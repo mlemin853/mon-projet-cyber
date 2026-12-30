@@ -17,6 +17,16 @@ Mise en œuvre d'un arbre de décision basé sur l'entropie de Shannon sans util
 ├── README.md
 └── requirements.txt
 ```
+Installation
+1. `python -m venv .venv`
+2. `.venv\Scripts\activate`
+3. `pip install -r requirements.txt`
+
+utilisation
+1. `python -m src.generate_data`
+2. `python -m src.main`
+3. `python -m src.decision_tree`
+
 Execution
 1. `python3 -m venv .venv && source .venv/bin/activate`
 2. `pip install -r requirements.txt`
